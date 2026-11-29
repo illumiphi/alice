@@ -1,0 +1,190 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "illumiphi",
+    "org_name": "ILLUMIPHI",
+    "repo": "alice",
+    "repo_name": "alice",
+    "title": "Alice",
+    "base_url": "https://illumiphi.github.io/alice",
+    "github_url": "https://github.com/illumiphi/alice",
+    "emblem": ""
+  },
+  "cards": {
+    "about": {
+      "id": "about",
+      "docname": "about",
+      "type": "article",
+      "title": "about",
+      "url": "https://illumiphi.github.io/alice/about.html",
+      "description": "I have always been deeply interested in architecture and have had the privilege of practicing it in many different domains.",
+      "description_source": "fallback",
+      "image_alt": "about",
+      "labels": [
+        "about"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://illumiphi.github.io/alice/changelog.html",
+      "description": "initalize project",
+      "description_source": "fallback",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "article",
+      "title": "connect",
+      "url": "https://illumiphi.github.io/alice/connect.html",
+      "description_source": "empty",
+      "image_alt": "connect"
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "demo",
+      "url": "https://illumiphi.github.io/alice/demos/demo.html",
+      "description_source": "empty",
+      "image_alt": "demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "demos",
+      "url": "https://illumiphi.github.io/alice/demos/",
+      "description_source": "empty",
+      "image_alt": "demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "glossary",
+      "url": "https://illumiphi.github.io/alice/glossary.html",
+      "description": "an example of how to structure a glossary item",
+      "description_source": "fallback",
+      "image_alt": "glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "alice",
+      "url": "https://illumiphi.github.io/alice/",
+      "description_source": "empty",
+      "image_alt": "alice"
+    },
+    "intro": {
+      "id": "intro",
+      "docname": "intro",
+      "type": "article",
+      "title": "<no title>",
+      "url": "https://illumiphi.github.io/alice/intro.html",
+      "description_source": "empty",
+      "image_alt": "<no title>"
+    },
+    "logs": {
+      "id": "logs",
+      "docname": "logs",
+      "type": "article",
+      "title": "logs",
+      "url": "https://illumiphi.github.io/alice/logs.html",
+      "description": "blog-tags blog-categories blog-drafts blog-archives blog-posts blog-feed",
+      "description_source": "fallback",
+      "image_alt": "logs"
+    },
+    "mission/index": {
+      "id": "mission/index",
+      "docname": "mission/index",
+      "type": "article",
+      "title": "mission",
+      "url": "https://illumiphi.github.io/alice/mission/",
+      "description_source": "empty",
+      "image_alt": "mission"
+    },
+    "modules/api/illumiphi/alice/__main__/index": {
+      "id": "modules/api/illumiphi/alice/__main__/index",
+      "docname": "modules/api/illumiphi/alice/__main__/index",
+      "type": "article",
+      "title": "illumiphi.alice.__main__",
+      "url": "https://illumiphi.github.io/alice/modules/api/illumiphi/alice/__main__/",
+      "description": "The package entry point into the application.",
+      "description_source": "fallback",
+      "image_alt": "illumiphi.alice.__main__"
+    },
+    "modules/api/illumiphi/alice/alice/index": {
+      "id": "modules/api/illumiphi/alice/alice/index",
+      "docname": "modules/api/illumiphi/alice/alice/index",
+      "type": "article",
+      "title": "illumiphi.alice.alice",
+      "url": "https://illumiphi.github.io/alice/modules/api/illumiphi/alice/alice/",
+      "description_source": "empty",
+      "image_alt": "illumiphi.alice.alice"
+    },
+    "modules/api/illumiphi/alice/app/index": {
+      "id": "modules/api/illumiphi/alice/app/index",
+      "docname": "modules/api/illumiphi/alice/app/index",
+      "type": "article",
+      "title": "illumiphi.alice.app",
+      "url": "https://illumiphi.github.io/alice/modules/api/illumiphi/alice/app/",
+      "description": "run the main app",
+      "description_source": "fallback",
+      "image_alt": "illumiphi.alice.app"
+    },
+    "modules/api/index": {
+      "id": "modules/api/index",
+      "docname": "modules/api/index",
+      "type": "article",
+      "title": "API Reference",
+      "url": "https://illumiphi.github.io/alice/modules/api/",
+      "description": "This page contains auto-generated API reference documentation 1.",
+      "description_source": "fallback",
+      "image_alt": "API Reference"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "modules",
+      "url": "https://illumiphi.github.io/alice/modules/",
+      "description_source": "empty",
+      "image_alt": "modules"
+    },
+    "refs/index": {
+      "id": "refs/index",
+      "docname": "refs/index",
+      "type": "article",
+      "title": "references",
+      "url": "https://illumiphi.github.io/alice/refs/",
+      "description_source": "empty",
+      "image_alt": "references"
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "todos",
+      "url": "https://illumiphi.github.io/alice/todos/",
+      "description_source": "empty",
+      "image_alt": "todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "usage",
+      "url": "https://illumiphi.github.io/alice/usage/",
+      "description_source": "empty",
+      "image_alt": "usage"
+    }
+  },
+  "labels": {
+    "about": "about"
+  }
+}

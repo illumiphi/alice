@@ -1,7 +1,4 @@
-from photon_platform.sphinxilator.global_conf import *
-import illumiphi.alice as module
-
-version = module.__version__
+from photon_platform.publish.global_conf import *
 
 org = "illumiphi"
 org_name = "illumiphi"
